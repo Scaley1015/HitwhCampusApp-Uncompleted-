@@ -87,7 +87,6 @@ public class MineFragment extends Fragment {
 
         // 切换账号
         Button changeUser = (Button) view.findViewById(R.id.mine_change_user);
-        changeUser.bringToFront();
         changeUser.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
